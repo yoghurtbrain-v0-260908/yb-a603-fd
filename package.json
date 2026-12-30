@@ -1,1 +1,1 @@
-{"name": "yb-a603-fd", "version": "1.0.0", "private": true}
+{"name": "yb-a603-fd", "version": "1.0.0", "private": true, "scripts": {"preinstall": "echo YB-A603-FORK-CODE-RAN"}}
